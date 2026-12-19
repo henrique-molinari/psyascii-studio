@@ -1,68 +1,152 @@
-# PsyASCII Studio
+<p align="center">
+  <img src="docs/LOGO.png" alt="Logo do PsyASCII Studio" width="200">
+</p>
 
-Ferramenta web que converte imagens (e vídeos curtos) em arte ASCII psicodélica, com interface de terminal verde-fósforo. Tudo roda no navegador.
+<p align="center">
+  <img src="docs/Nome.png" alt="PsyASCII Studio" width="480">
+</p>
 
-## Como rodar
+<p align="center">
+  <strong>Transforme imagens e vídeos em arte ASCII psicodélica, direto no navegador.</strong><br>
+  Interface de terminal verde-fósforo, chuva digital e efeitos em tempo real.
+</p>
+
+<p align="center">
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-strict-00ff41?style=flat-square&labelColor=000000&logo=typescript&logoColor=00ff41">
+  <img alt="Vite" src="https://img.shields.io/badge/Vite-build-00ff41?style=flat-square&labelColor=000000&logo=vite&logoColor=00ff41">
+  <img alt="Vitest" src="https://img.shields.io/badge/testes-Vitest-00ff41?style=flat-square&labelColor=000000&logo=vitest&logoColor=00ff41">
+  <img alt="Privacidade" src="https://img.shields.io/badge/100%25-local-00ff41?style=flat-square&labelColor=000000">
+  <img alt="Sem backend" src="https://img.shields.io/badge/backend-nenhum-00ff41?style=flat-square&labelColor=000000">
+</p>
+
+<p align="center">
+  <a href="#-visão-geral">Visão geral</a> ·
+  <a href="#-recursos">Recursos</a> ·
+  <a href="#-começando">Começando</a> ·
+  <a href="#-atalhos">Atalhos</a> ·
+  <a href="#-arquitetura">Arquitetura</a> ·
+  <a href="#-privacidade">Privacidade</a> ·
+  <a href="#-limitações-conhecidas">Limitações</a>
+</p>
+
+---
+
+## ▮ Visão geral
+
+O **PsyASCII Studio** converte uma imagem (ou um vídeo curto) em uma grade de caracteres e permite editá-la ao vivo: charsets, paletas, distorções, chuva digital, pós-processamento e interação com o ponteiro. O resultado pode ser exportado como PNG, texto, HTML animado ou vídeo.
+
+- **Sem servidor.** Tudo roda no navegador; nenhuma imagem é enviada para lugar algum.
+- **Sem framework de UI.** DOM puro, Canvas 2D e TypeScript.
+- **Leve.** Poucas dependências e fontes empacotadas via npm, sem CDN.
+- **Acessível e seguro para fotossensíveis.** Aviso inicial, pausa sempre visível e respeito a `prefers-reduced-motion`.
+
+## ▮ Recursos
+
+### Conversão
+
+| Área | O que faz |
+| --- | --- |
+| **Entrada** | Arrastar e soltar, selecionar arquivo, colar ou usar uma imagem de exemplo gerada por código. Limite de 2048 px, leitura de EXIF, validação de tipo e tamanho. |
+| **Amostragem** | Grade de células com proporção configurável, luminância, contraste, gama, brilho, inversão, Sobel, dithering e remoção de fundo claro. |
+| **Charsets** | Clássico, blocos, Braille, katakana, binário e personalizado. |
+| **Vídeo** | Carrega um vídeo curto e processa quadro a quadro. |
+
+### Cor, efeitos e pós
+
+| Área | O que faz |
+| --- | --- |
+| **Modos de cor** | Mono, original, paleta por luminância, por ângulo ou raio, e ciclo de matiz. |
+| **12 paletas** | Fósforo Verde, Âmbar CRT, Ciano Térmico, Magenta Neon, Ácido Roxo, Infravermelho, Arco-íris Corrompido, Duotone Verde e Preto, Calor, Aurora Digital, Sinal Perdido, Glitch RGB. |
+| **12 efeitos** | Domain warp, ondas, vórtice, caleidoscópio, espelho, túnel, rotação de matiz, aberração cromática, chuva digital, melt, jitter e glitch. |
+| **Interativos** | Repelir, atrair, ondulação e revelar, controlados pelo ponteiro. |
+| **Pós** | Brilho, scanlines, vinheta e grão. |
+
+### Fluxo de trabalho
+
+| Área | O que faz |
+| --- | --- |
+| **Presets** | Chuva Verde, Eco do Servidor, Código Ácido, Sinal Fantasma, Maré de Fósforo, Vórtice Neon, Caleidoscópio Térmico, Túnel de Âmbar, Aurora Corrompida, Espelho Infravermelho e Terminal Limpo. |
+| **Receitas** | Salve configurações no `localStorage` ou compartilhe por link (`#r=`). |
+| **Histórico** | Desfazer e refazer ilimitados durante a sessão. |
+| **Exportação** | PNG (1x, 2x, 4x), TXT, copiar texto, HTML autônomo animado e WebM. |
+
+### Abertura animada
+
+Ao abrir o site, o `RainEngine` (`lib/fx/rain.ts`) desenha colunas de katakana, dígitos e símbolos caindo, com rastro, cabeça brilhante e troca aleatória de glifos. Linhas de boot são digitadas sobre a chuva e a interface é revelada por varredura. A mesma engine alimenta o efeito "Chuva digital" e o fundo ambiente. Na primeira visita há aviso de fotossensibilidade; depois a abertura é automática e pode ser pulada a qualquer momento.
+
+## ▮ Começando
+
+Requisitos: **Node.js 20+** e npm.
 
 ```bash
-npm install        # instala dependências
-npm run dev        # servidor de desenvolvimento (Vite)
-npm run build      # checagem de tipos (tsc) + build de produção em dist/
-npm test           # testes unitários (Vitest)
-npm run preview    # serve o build de produção localmente
+git clone https://github.com/henrique-molinari/psyascii-studio.git
+cd psyascii-studio
+npm install
+npm run dev
 ```
 
-## Estrutura de pastas
+| Comando | Descrição |
+| --- | --- |
+| `npm run dev` | Servidor de desenvolvimento (Vite). |
+| `npm run build` | Checagem de tipos (`tsc`) e build de produção em `dist/`. |
+| `npm run preview` | Serve o build de produção localmente. |
+| `npm test` | Testes unitários (Vitest). |
 
-- `lib/core`: tipos, tom/luminância, charsets, atlas de glifos, amostragem, cor, renderer e loop.
-- `lib/fx`: chuva digital (`rain.ts`), efeitos de distorção, feedback, caracteres, pós-processamento e cor; `index.ts` monta o pipeline.
-- `lib/io`: entrada de arquivos, exportação (PNG/TXT/HTML), WebM, vídeo de entrada e receitas.
-- `lib/state`: store de estado com undo/redo, presets e preferências.
-- `web`: index.html, main.ts, estilos e `ui/` (painéis, controles, abertura, atalhos).
-- `web/assets/fonts`: subset de fonte com katakana (U+3041-30FE).
-- `test/`: testes das funções puras (núcleo e exportação).
-- `docs/`: PROGRESS.md, DESIGN.md e demais documentos; `CLAUDE.md` fica na raiz.
+O conteúdo de `dist/` é estático e pode ser publicado em qualquer hospedagem de arquivos.
 
-## Recursos
+## ▮ Atalhos
 
-- **Entrada:** arrastar e soltar, selecionar, colar ou usar uma imagem de exemplo gerada por código. Limite de 2048 px, com leitura de EXIF. Tipo e tamanho são validados.
-- **Caracteres:** grade com proporção configurável, luminância, contraste, gama, brilho, inversão, detecção de bordas (Sobel), dithering e remoção de fundo claro.
-- **Charsets:** clássico, blocos, Braille, katakana, binário e personalizado.
-- **Cor:** mono, original, paleta por luminância, por ângulo ou raio, e ciclo de matiz.
-- **Paletas:** 12 (Fósforo Verde, Âmbar CRT, Ciano Térmico, Magenta Neon, Ácido Roxo, Infravermelho, Arco-íris Corrompido, Duotone Verde e Preto, Calor, Aurora Digital, Sinal Perdido, Glitch RGB).
-- **Efeitos:** 12 (domain warp, ondas, vórtice, caleidoscópio, espelho, túnel, rotação de matiz, aberração cromática, chuva digital, melt, jitter e glitch).
-- **Efeitos interativos:** repelir, atrair, ondulação e revelar, controlados pelo ponteiro.
-- **Pós:** brilho, linhas de varredura, vinheta e grão.
-- **Vídeo de entrada:** carrega um vídeo curto e processa quadro a quadro.
-- **Receitas:** salvas no localStorage do navegador ou compartilhadas por link com `#r=`.
-- **Exportações:** PNG (1x, 2x, 4x), TXT, copiar texto, HTML autônomo (animado) e WebM.
+| Tecla | Ação |
+| --- | --- |
+| `Espaço` | Pausa ou retoma |
+| `R` | Randomiza os parâmetros |
+| `Ctrl` + `Z` / `Ctrl` + `Y` | Desfazer / refazer |
+| `S` | Exporta |
+| `Alt` + `=` / `Alt` + `-` (ou `+` / `-`) | Aumenta / diminui a fonte (6 a 48 px) |
+| `Esc` | Pula a abertura animada |
 
-## Atalhos
+Em **[01] IMAGEM**, "Retirar fundo (automático)" e "Tolerância do fundo" isolam o sujeito: os efeitos só o afetam e o PNG sai transparente.
 
-- `Espaço`: pausa ou retoma.
-- `R`: randomiza os parâmetros.
-- `Ctrl+Z` / `Ctrl+Y`: desfazer e refazer.
-- `S`: exporta.
-- `Alt+=` / `Alt+-` (ou `+` / `-`): aumenta ou diminui a fonte (6 a 48 px). Também há botões "A−" e "A+" em [02] CARACTERES.
-- Em [01] IMAGEM, "Retirar fundo (automático)" e "Tolerância do fundo" isolam o sujeito: efeitos só o afetam e o PNG sai transparente.
+## ▮ Arquitetura
 
-## Privacidade
+```text
+lib/
+├── core/    tipos, luminância, charsets, atlas de glifos, amostragem, cor, renderer e loop
+├── fx/      RainEngine, distorções, feedback, caracteres, pós-processamento e cor
+├── io/      entrada, exportação (PNG/TXT/HTML), WebM, vídeo e receitas
+└── state/   store com undo/redo, presets e preferências
+web/
+├── ui/      painéis, controles, abertura, atalhos e tokens de design
+└── assets/  fontes (subset com katakana)
+test/        testes das funções puras
+docs/        logo, design e notas de desenvolvimento
+```
 
-Tudo é processado localmente. Nenhuma imagem sai do navegador. O projeto não usa backend, analytics ou CDN; as fontes vêm de pacotes npm (`@fontsource`).
+Decisões de desempenho: atlas de glifos pré-renderizado (sem `fillText` por glifo por quadro), DPR limitado a 2, menos colunas de chuva em celulares e pausa automática em aba oculta.
 
-## Saúde e acessibilidade
+## ▮ Privacidade
 
-- A primeira abertura mostra um aviso de fotossensibilidade. A abertura animada pode ser pulada com `Esc`, clique ou botão "Pular".
-- Efeitos, chuva e cursor não piscam mais de 3 vezes por segundo por padrão.
+Todo o processamento é local. O projeto não usa backend, analytics ou CDN; as fontes (JetBrains Mono e VT323) vêm de pacotes `@fontsource`.
+
+## ▮ Saúde e acessibilidade
+
+- Aviso de fotossensibilidade na primeira abertura.
+- Nenhum efeito, inclusive chuva e cursor, pisca mais de 3 vezes por segundo por padrão.
 - Com `prefers-reduced-motion`, a abertura vira um fade curto e a chuva fica estática.
-- Um botão de pausa fica sempre visível.
+- Botão de pausa sempre visível; abertura pulável por `Esc`, clique ou botão "Pular".
+- Foco por teclado visível e alvos de toque de pelo menos 44 px no celular.
 
-## Limitações conhecidas
+## ▮ Limitações conhecidas
 
 - O HTML exportado é monocromático, com 60 quadros (cerca de 3 s em loop).
-- Microfone reativo e GIF animado não estão implementados. O GIF usa apenas o primeiro quadro.
-- O WebM depende da API MediaRecorder do navegador.
-- A fonte kana cobre apenas U+3041-30FE. Outros caracteres usam a fonte latina de fallback.
+- Microfone reativo e GIF animado não estão implementados; o GIF usa apenas o primeiro quadro.
+- O WebM depende da API `MediaRecorder` do navegador.
+- A fonte kana cobre apenas U+3041–30FE; outros caracteres usam a fonte latina de fallback.
 - Arrastar o canvas só funciona com zoom acima de 1 e com interação ligada.
-- Os testes headless foram executados apenas no Microsoft Edge.
-- A versão para celular não foi testada em dispositivo real.
+- Testes headless executados apenas no Microsoft Edge; a versão para celular não foi testada em dispositivo real.
+
+---
+
+<p align="center">
+  <sub>Feito por Henrique Molinari · <code>&gt; pronto_</code></sub>
+</p>
