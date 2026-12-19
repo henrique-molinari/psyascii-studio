@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="docs/LOGO.png" alt="Logo do PsyASCII Studio" width="200">
+  <img src="docs/LOGO.png" alt="Logo do PsyASCII Studio" width="640">
 </p>
 
 <p align="center">
-  <img src="docs/Nome.png" alt="PsyASCII Studio" width="480">
+  <img src="docs/Nome.png" alt="PsyASCII Studio" width="520">
 </p>
 
 <p align="center">
