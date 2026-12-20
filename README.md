@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <a href="https://psyascii-studio.vercel.app"><img alt="Acessar o site" src="https://img.shields.io/badge/%E2%96%B6%20ACESSAR%20O%20SITE-00ff41?style=for-the-badge&labelColor=000000"></a>
+  <a href="https://psyascii.guaxim.com/"><img alt="Acessar o site" src="https://img.shields.io/badge/%E2%96%B6%20ACESSAR%20O%20SITE-00ff41?style=for-the-badge&labelColor=000000"></a>
 </p>
 
 <p align="center">
