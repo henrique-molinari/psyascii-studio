@@ -31,7 +31,8 @@
   <a href="#-arquitetura">Arquitetura</a> ·
   <a href="#-privacidade">Privacidade</a> ·
   <a href="#-limitações-conhecidas">Limitações</a> ·
-  <a href="#-licença">Licença</a>
+  <a href="#-licença">Licença</a> ·
+  <a href="#-segurança">Segurança</a>
 </p>
 
 ---
@@ -152,18 +153,15 @@ Todo o processamento é local. O projeto não usa backend, analytics ou CDN; as 
 
 ## ▮ Licença
 
-**Copyright © 2026 Henrique Molinari. Todos os direitos reservados.**
+**Copyright © 2026 Guaxim. Todos os direitos reservados.**
 
-Este projeto é de autoria exclusiva de Henrique Molinari e **não é software livre nem de código aberto**. O código-fonte está visível apenas para consulta e avaliação. Sem autorização prévia e por escrito do autor, é proibido:
+O PsyASCII Studio é propriedade da **Guaxim**, com todos os direitos exercidos por **Henrique Molinari** e **João Augusto de Freitas**. Não é software livre nem de código aberto, e **ninguém pode copiar o código, o design ou a ideia do projeto**. Sem autorização prévia e por escrito dos autores, é proibido copiar, redistribuir, modificar, criar obras derivadas, usar comercialmente ou se passar pelo autor.
 
-- copiar, clonar para republicação, redistribuir ou publicar o código, total ou parcialmente;
-- modificar, criar obras derivadas ou usar o projeto como base de outro produto;
-- usar o projeto, o nome, o logotipo ou o design em fins comerciais;
-- apresentar o projeto ou parte dele como de sua própria autoria.
+O uso do site publicado, para criar e exportar suas próprias artes, é livre; as imagens que você converte continuam sendo suas. Os termos completos estão em [LICENSE](LICENSE).
 
-O uso do site publicado, para criar e exportar suas próprias artes, é livre. As imagens que você converte continuam sendo suas.
+## ▮ Segurança
 
-Para pedir permissão de uso, entre em contato com o autor pelo GitHub.
+Encontrou uma vulnerabilidade? Não abra uma issue pública. Veja a [política de segurança](SECURITY.md) e use o relatório privado do GitHub.
 
 ---
 
