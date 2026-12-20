@@ -12,6 +12,10 @@
 </p>
 
 <p align="center">
+  <a href="https://psyascii-studio.vercel.app"><img alt="Acessar o site" src="https://img.shields.io/badge/%E2%96%B6%20ACESSAR%20O%20SITE-00ff41?style=for-the-badge&labelColor=000000"></a>
+</p>
+
+<p align="center">
   <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-strict-00ff41?style=flat-square&labelColor=000000&logo=typescript&logoColor=00ff41">
   <img alt="Vite" src="https://img.shields.io/badge/Vite-build-00ff41?style=flat-square&labelColor=000000&logo=vite&logoColor=00ff41">
   <img alt="Vitest" src="https://img.shields.io/badge/testes-Vitest-00ff41?style=flat-square&labelColor=000000&logo=vitest&logoColor=00ff41">
@@ -26,7 +30,8 @@
   <a href="#-atalhos">Atalhos</a> ·
   <a href="#-arquitetura">Arquitetura</a> ·
   <a href="#-privacidade">Privacidade</a> ·
-  <a href="#-limitações-conhecidas">Limitações</a>
+  <a href="#-limitações-conhecidas">Limitações</a> ·
+  <a href="#-licença">Licença</a>
 </p>
 
 ---
@@ -144,6 +149,21 @@ Todo o processamento é local. O projeto não usa backend, analytics ou CDN; as 
 - A fonte kana cobre apenas U+3041–30FE; outros caracteres usam a fonte latina de fallback.
 - Arrastar o canvas só funciona com zoom acima de 1 e com interação ligada.
 - Testes headless executados apenas no Microsoft Edge; a versão para celular não foi testada em dispositivo real.
+
+## ▮ Licença
+
+**Copyright © 2026 Henrique Molinari. Todos os direitos reservados.**
+
+Este projeto é de autoria exclusiva de Henrique Molinari e **não é software livre nem de código aberto**. O código-fonte está visível apenas para consulta e avaliação. Sem autorização prévia e por escrito do autor, é proibido:
+
+- copiar, clonar para republicação, redistribuir ou publicar o código, total ou parcialmente;
+- modificar, criar obras derivadas ou usar o projeto como base de outro produto;
+- usar o projeto, o nome, o logotipo ou o design em fins comerciais;
+- apresentar o projeto ou parte dele como de sua própria autoria.
+
+O uso do site publicado, para criar e exportar suas próprias artes, é livre. As imagens que você converte continuam sendo suas.
+
+Para pedir permissão de uso, entre em contato com o autor pelo GitHub.
 
 ---
 
