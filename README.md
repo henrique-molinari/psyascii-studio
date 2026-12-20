@@ -12,15 +12,15 @@
 </p>
 
 <p align="center">
-  <a href="https://psyascii.guaxim.com/"><img alt="Acessar o site" src="https://img.shields.io/badge/%E2%96%B6%20ACESSAR%20O%20SITE-00ff41?style=for-the-badge&labelColor=000000"></a>
+  <a href="https://psyascii.guaxim.com/"><img alt="Acessar o site" src="https://img.shields.io/badge/%E2%96%B6%20ACESSAR%20O%20SITE-50f880?style=for-the-badge&labelColor=000000"></a>
 </p>
 
 <p align="center">
-  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-strict-00ff41?style=flat-square&labelColor=000000&logo=typescript&logoColor=00ff41">
-  <img alt="Vite" src="https://img.shields.io/badge/Vite-build-00ff41?style=flat-square&labelColor=000000&logo=vite&logoColor=00ff41">
-  <img alt="Vitest" src="https://img.shields.io/badge/testes-Vitest-00ff41?style=flat-square&labelColor=000000&logo=vitest&logoColor=00ff41">
-  <img alt="Privacidade" src="https://img.shields.io/badge/100%25-local-00ff41?style=flat-square&labelColor=000000">
-  <img alt="Sem backend" src="https://img.shields.io/badge/backend-nenhum-00ff41?style=flat-square&labelColor=000000">
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-strict-50f880?style=flat-square&labelColor=000000&logo=typescript&logoColor=50f880">
+  <img alt="Vite" src="https://img.shields.io/badge/Vite-build-50f880?style=flat-square&labelColor=000000&logo=vite&logoColor=50f880">
+  <img alt="Vitest" src="https://img.shields.io/badge/testes-Vitest-50f880?style=flat-square&labelColor=000000&logo=vitest&logoColor=50f880">
+  <img alt="Privacidade" src="https://img.shields.io/badge/100%25-local-50f880?style=flat-square&labelColor=000000">
+  <img alt="Sem backend" src="https://img.shields.io/badge/backend-nenhum-50f880?style=flat-square&labelColor=000000">
 </p>
 
 <p align="center">
